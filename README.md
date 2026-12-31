@@ -1,0 +1,1 @@
+Streams pytest timing logs inside tar archives received over a Unix socket and prints top slow test durations as compact JSON using O(1) heap memory.
