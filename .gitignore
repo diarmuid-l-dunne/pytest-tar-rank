@@ -1,0 +1,10 @@
+.obsidian/workspace.json
+.DS_Store
+.cache/
+Thumbs.db
+.pytest_cache/
+out/
+.ruff_cache/
+__pycache__/
+.idea/
+*.swo
